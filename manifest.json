@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "languages": {
+    "en": {
+      "version": "1.0.0",
+      "url": "packs/en.json",
+      "size": 710,
+      "sha256": "1aaabbcf5e17721e4f81766e92e778a7b7b7710d11e558d6178e454897dc3621"
+    },
+    "tr": {
+      "version": "1.0.0",
+      "url": "packs/tr.json",
+      "size": 772,
+      "sha256": "756ed2ae2b696c6683f36f05e51a383ad6abb86f5c4fe14839df3e9ae0835660"
+    },
+    "ar": {
+      "version": "1.0.0",
+      "url": "packs/ar.json",
+      "size": 1044,
+      "sha256": "a203d7d39476cb6bb7a69c00441e45bf2afb2da14ee14a0ca0cfdf35bb05e547"
+    }
+  }
+}
